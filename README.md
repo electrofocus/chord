@@ -6,16 +6,12 @@ Saved with Ableton Live 12.4.
 
 ## Install
 
-Clone the repo into the Chord folder of your User Library:
-
-```sh
-cd ~/Music/Ableton/User\ Library/Presets/MIDI\ Effects/Chord
-git clone https://github.com/electrofocus/chord.git "Minor Chords"
-```
+1. Download `Minor-Chords-vX.Y.Z.zip` from the [latest release](https://github.com/electrofocus/chord/releases/latest).
+2. Unzip it into `~/Music/Ableton/User Library/Presets/MIDI Effects/Chord/`. This gives you a `Minor Chords` folder there.
 
 The presets then show up in Live's browser under **User Library → Presets → MIDI Effects → Chord → Minor Chords**. Drag one onto a MIDI track in front of an instrument.
 
-To get new presets later, run `git pull` in that folder.
+To update, download the newer zip and unzip it over the old folder.
 
 ## Presets
 
